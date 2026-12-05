@@ -1,0 +1,10 @@
+Toyota Camry 28999.99
+Honda Civic 27650.00
+Ford Mustang 33995.00
+Chevrolet Malibu 25400.00
+Nissan Altima 28100.00
+Hyundai Sonata 27900.00
+Kia K5 26800.00
+Subaru Legacy 24900.00
+Volkswagen Jetta 23995.00
+Mazda Mazda3 24150.00
